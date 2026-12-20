@@ -25,3 +25,8 @@ Custom Blackjack with a Story, draw cards, use cheat cards, and win as much mone
 - Names can be changed in the Config.txt
 - Dialogue is used for actions instead of notifications
 - Added two new name categories(AI Models, Minecraft)
+
+# Blackjack v0.8.1 Hotfix
+- Fixed a bug preventing players from quitting out of the Battle Royale menu
+- Updated the main menu header and added 2026 ECG Studios branding
+
