@@ -12,3 +12,16 @@ Custom Blackjack with a Story, draw cards, use cheat cards, and win as much mone
 - Introduced Endless Mode
 - Introduced Watch Bots Mode
 - Added Cheat Cards(Only one, but more to come)
+
+# v0.8-Deal
+- Updated Several UI features
+- Changed AI Risk Threshold([5,9] to [4,7])
+- BATTLE ROYALE!
+- 6 different BR modes, 2 player, 4 player, 10 player
+20 player, 40 player, and 100 player
+- Two new Cards(Force Draw, Shield Card)
+- Updated Cheat Card Mechanics(You can only hold one now)
+- Bots can now use Cheat Cards
+- Names can be changed in the Config.txt
+- Dialogue is used for actions instead of notifications
+- Added two new name categories(AI Models, Minecraft)
