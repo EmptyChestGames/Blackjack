@@ -1,0 +1,1 @@
+AllowedCategories=Spongebob, Scott Pilgrim, Call of Duty
